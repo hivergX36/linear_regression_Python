@@ -61,5 +61,12 @@ class regression:
         print("Coefficient:", self.coefficient)
         
     def plot_results(self):
-        plt.scatter(self.Predictor, self.Labels, color='blue')
+        plt.scatter(self.Predictor, self.Labels, color='blue', label='Data points')
+        regression_line = [self.intercept + self.coefficient * x for x in self.Predictor]
+        plt.plot(self.Predictor, regression_line, color='red', label='Regression line')
+        plt.xlabel('Predictor')
+        plt.ylabel('Labels')
+        plt.title('Linear Regression')
+        plt.legend()
+        plt.show()
      
