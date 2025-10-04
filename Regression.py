@@ -1,4 +1,5 @@
 import re 
+import matplotlib.pyplot as plt
 
 class regression:
     
@@ -52,7 +53,13 @@ class regression:
         
         
         
-    def regression_coefficient_gradient_descent(self):
-        a = 10 
+    def display_results(self):
+        print("Labels:", self.Labels)
+        print("Predictor:", self.Predictor)
+        print("Covariance:", self.covariance)
+        print("Intercept:", self.intercept)
+        print("Coefficient:", self.coefficient)
         
-       
+    def plot_results(self):
+        plt.scatter(self.Predictor, self.Labels, color='blue')
+     
